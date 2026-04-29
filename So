@@ -1,0 +1,49 @@
+# Ahihu
+Ahihi
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>System Check</title>
+  <style>
+    body {
+      background: black;
+      color: red;
+      font-family: monospace;
+      text-align: center;
+      margin-top: 20%;
+    }
+    .blink {
+      animation: blink 1s infinite;
+    }
+    @keyframes blink {
+      0% {opacity: 1;}
+      50% {opacity: 0;}
+      100% {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <h1>⚠ SYSTEM SCANNING...</h1>
+  <p id="text">Mengakses data...</p>
+  <p class="blink">JANGAN TUTUP HALAMAN</p>  <script>
+    const messages = [
+      "Mengambil data pribadi...",
+      "Mendeteksi aktivitas mencurigakan...",
+      "Menghubungkan ke server...",
+      "Mengirim laporan..."
+    ];
+
+    let i = 0;
+    const text = document.getElementById("text");
+
+    const interval = setInterval(() => {
+      if (i < messages.length) {
+        text.innerText = messages[i];
+        i++;
+      } else {
+        clearInterval(interval);
+        document.body.innerHTML = "<h1 style='color:white'>😆 KETIPU!</h1><p style='color:white'>Santai bro, ini cuma prank</p>";
+      }
+    }, 1500);
+  </script></body>
+</html>
